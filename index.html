@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>alvinvirginius</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #ffffff;
+      color: #111111;
+      line-height: 1.55;
+    }
+
+    header {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .site-title {
+      font-size: 1.1rem;
+      color: #111111;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    nav a {
+      color: #0000ff;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+
+    .page-section {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 2rem;
+      padding: 2.5rem 0;
+      border-bottom: 1px solid #eeeeee;
+    }
+
+    .sidebar-meta {
+      font-size: 0.95rem;
+      color: #222222;
+    }
+
+    .sidebar-meta p {
+      margin: 0 0 0.35rem 0;
+    }
+
+    .main-heading {
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      font-weight: 500;
+      color: #0000ff;
+      margin: 0 0 1.5rem 0;
+      line-height: 1.1;
+    }
+
+    .content p {
+      margin: 0 0 1rem 0;
+      max-width: 68ch;
+    }
+
+    .content ul {
+      margin: 0.5rem 0 1.25rem 0;
+      padding-left: 1.4rem;
+      max-width: 68ch;
+    }
+
+    .content li {
+      margin-bottom: 0.45rem;
+    }
+
+    .form-box {
+      max-width: 520px;
+      margin-top: 1.25rem;
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .form-box label {
+      font-size: 0.9rem;
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    .form-box input,
+    .form-box textarea {
+      width: 100%;
+      padding: 0.65rem 0.75rem;
+      border: 1px solid #cccccc;
+      border-radius: 3px;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    .form-box textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .form-box button {
+      width: fit-content;
+      padding: 0.6rem 1.2rem;
+      background-color: #0000ff;
+      color: #ffffff;
+      border: none;
+      border-radius: 3px;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+
+    .form-box button:hover {
+      opacity: 0.9;
+    }
+
+    footer {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      color: #444444;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      .page-section {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="site-title" href="#a-propos">alvinvirginius</a>
+    <nav>
+      <a href="#a-propos">À propos</a>
+      <a href="#formations">Formations</a>
+      <a href="#experiences">Expériences</a>
+      <a href="#competences">Compétences</a>
+      <a href="#contactez-moi">Contactez-moi</a>
+      <a href="#about-me">About me</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="a-propos" class="page-section">
+      <aside class="sidebar-meta">
+        <p>12/1/2026</p>
+        <p>alvinvirginius1</p>
+      </aside>
+      <div class="content">
+        <h1 class="main-heading">À propos</h1>
+        <p>J'ai 18 ans, je suis né le 20 février 2008.</p>
+        <p>Je suis actuellement étudiant en première année du BUT R&amp;T de l'UPEC sur le site de Vitry-sur-Seine (94400).</p>
+        <p>Je suis un élève sérieux, motivé à apprendre et travailler et assidu.</p>
+        <p>En dehors des cours, j'ai plusieurs passions, comme toutes les personnes de mon âge ou presque : j'aime la musique, les films, les séries, les jeux vidéo, l'IA et le rugby.</p>
+      </div>
+    </section>
+
+    <section id="formations" class="page-section">
+      <aside class="sidebar-meta">
+        <p>12/1/2026</p>
+        <p>alvinvirginius1</p>
+      </aside>
+      <div class="content">
+        <h2 class="main-heading">Formations</h2>
+        <ul>
+          <li>Bachelier de la série générale de 2026 avec les spécialités physique-chimie et mathématiques plus l'option mathématiques expertes en terminale et la spécialité NSI en première.</li>
+          <li>Je suis actuellement la formation R&amp;T de l'UPEC au site de Vitry-sur-Seine.</li>
+          <li>J'ai obtenu ma deuxième certification pix en 2026.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="experiences" class="page-section">
+      <aside class="sidebar-meta">
+        <p>12/1/2026</p>
+        <p>alvinvirginius1</p>
+      </aside>
+      <div class="content">
+        <h2 class="main-heading">Expériences</h2>
+        <p>Ma première expérience professionnelle fut mon stage d'observation en classe de 3ème d'une durée d'une semaine au C.O.M Bagneux rugby en hiver 2023/2024. J'y ai appris la pédagogie principalement et les différentes manières d'apprendre selon l'âge de l'enfant.</p>
+        <p>Ma seconde expérience professionnelle fut mon stage en entreprise en classe de 2nd qui lui durera deux semaines au siège parisien de STMicroelectronics à Montrouge.</p>
+      </div>
+    </section>
+
+    <section id="competences" class="page-section">
+      <aside class="sidebar-meta">
+        <p>12/1/2026</p>
+        <p>alvinvirginius1</p>
+      </aside>
+      <div class="content">
+        <h2 class="main-heading">Compétences</h2>
+        <p>Via le sport, l'école et la formation j'ai acquis et suis en train de développer plusieurs compétences.</p>
+        <p>Mes compétences acquises sont :</p>
+        <ul>
+          <li>Un niveau C1 en anglais (je le parle couramment et le pratique de manière journalière à l'écrit comme à l'oral).</li>
+          <li>Un niveau A2 en allemand.</li>
+          <li>Une compréhension et une utilisation basique des langages de programmation : python, HTML, CSS (acquises en NSI en classe de première).</li>
+          <li>Le travail d'équipe et le leadership dans une certaine mesure (acquises au rugby).</li>
+        </ul>
+        <p>Mes compétences en développement sont :</p>
+        <ul>
+          <li>L'utilisation des langages : HTML, CSS, Java...</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contactez-moi" class="page-section">
+      <aside class="sidebar-meta">
+        <p>12/1/2026</p>
+        <p>alvinvirginius1</p>
+      </aside>
+      <div class="content">
+        <h2 class="main-heading">Contactez-moi</h2>
+        <p>Pour me contacter, veuillez entrer votre nom, votre adresse mail et votre message avant de l'envoyer. Mon mail est : alvin.virginius1@gmail.com.</p>
+        <form class="form-box" action="mailto:alvin.virginius1@gmail.com" method="post" enctype="text/plain">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" />
+          </div>
+          <div>
+            <label for="email">Email (required)</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+          <button type="submit">Envoyer</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="about-me" class="page-section">
+      <aside class="sidebar-meta">
+        <p>12/14/2026</p>
+        <p>alvinvirginius1</p>
+      </aside>
+      <div class="content">
+        <h2 class="main-heading">About me</h2>
+        <p>I am 18 years old, I was born on February 20, 2008.</p>
+        <p>I am currently a first-year student in the R&amp;T (Networks and Telecommunications) BUT program at UPEC, based at the Vitry-sur-Seine campus (94400).</p>
+        <p>I am a serious, diligent student, highly motivated to learn and work.</p>
+        <p>Outside of my studies, I have several interests—much like most people my age. I enjoy music, films, TV series, and video games. I have been using electronic devices since childhood, primarily for gaming—an interest first sparked by my father. This enduring passion for video games led to an interest in how they are created and how they function. More recently, with the emergence of...</p>
+        <p>...category and continued there until I was 13—in the under-14s age group—at which point C.O.M. Bagneux formed a joint team with another club, RC Val de Bièvre (RCVB), under the name "Rassemblement Sud Paris" (RSP). This arrangement remained in place until this year; now 18 and in the under-19s category, following the split between the two clubs, I joined RCVB—which has formed a new partnership this year with AAS Fresnes under the name "Union 94." At the same time, as I am 18, I also play for RCVB's senior squad.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>alvinvirginius</span>
+    <span>BUT R&amp;T UPEC — GitHub Pages</span>
+  </footer>
+</body>
+</html>
